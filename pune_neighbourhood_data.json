@@ -1,0 +1,22 @@
+[
+  {"location": "Koregaon Park, Pune", "safety_score": 9, "traffic_score": 7, "schools": 12, "hospitals": 6, "future_growth": "High", "avg_price_per_sqft": 8000},
+  {"location": "Kalyani Nagar, Pune", "safety_score": 9, "traffic_score": 7, "schools": 11, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 7500},
+  {"location": "Viman Nagar, Pune", "safety_score": 8, "traffic_score": 6, "schools": 10, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 7000},
+  {"location": "Kharadi, Pune", "safety_score": 8, "traffic_score": 6, "schools": 9, "hospitals": 4, "future_growth": "High", "avg_price_per_sqft": 6500},
+  {"location": "Hadapsar, Pune", "safety_score": 7, "traffic_score": 6, "schools": 8, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 5500},
+  {"location": "Hinjewadi, Pune", "safety_score": 8, "traffic_score": 5, "schools": 9, "hospitals": 4, "future_growth": "High", "avg_price_per_sqft": 6000},
+  {"location": "Wakad, Pune", "safety_score": 7, "traffic_score": 5, "schools": 8, "hospitals": 3, "future_growth": "Medium", "avg_price_per_sqft": 5000},
+  {"location": "Baner, Pune", "safety_score": 8, "traffic_score": 6, "schools": 10, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 6800},
+  {"location": "Aundh, Pune", "safety_score": 8, "traffic_score": 7, "schools": 11, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 7200},
+  {"location": "Kothrud, Pune", "safety_score": 8, "traffic_score": 7, "schools": 12, "hospitals": 6, "future_growth": "Medium", "avg_price_per_sqft": 6500},
+  {"location": "Pimple Saudagar, Pune", "safety_score": 7, "traffic_score": 5, "schools": 7, "hospitals": 3, "future_growth": "Medium", "avg_price_per_sqft": 4800},
+  {"location": "Magarpatta, Pune", "safety_score": 9, "traffic_score": 6, "schools": 10, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 7000},
+  {"location": "Wagholi, Pune", "safety_score": 6, "traffic_score": 4, "schools": 6, "hospitals": 3, "future_growth": "Low", "avg_price_per_sqft": 4000},
+  {"location": "Undri, Pune", "safety_score": 7, "traffic_score": 5, "schools": 7, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 4500},
+  {"location": "NIBM, Pune", "safety_score": 8, "traffic_score": 6, "schools": 9, "hospitals": 4, "future_growth": "High", "avg_price_per_sqft": 6000},
+  {"location": "Balewadi, Pune", "safety_score": 8, "traffic_score": 5, "schools": 8, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 5500},
+  {"location": "Shivaji Nagar, Pune", "safety_score": 7, "traffic_score": 7, "schools": 10, "hospitals": 5, "future_growth": "Medium", "avg_price_per_sqft": 6200},
+  {"location": "Deccan, Pune", "safety_score": 8, "traffic_score": 7, "schools": 11, "hospitals": 6, "future_growth": "High", "avg_price_per_sqft": 7500},
+  {"location": "Kondhwa, Pune", "safety_score": 7, "traffic_score": 6, "schools": 8, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 5000},
+  {"location": "Katraj, Pune", "safety_score": 6, "traffic_score": 5, "schools": 7, "hospitals": 3, "future_growth": "Low", "avg_price_per_sqft": 4200}
+]

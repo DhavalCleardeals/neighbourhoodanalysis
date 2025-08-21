@@ -1,0 +1,22 @@
+[
+  {"location": "Satellite, Ahmedabad", "safety_score": 8, "traffic_score": 6, "schools": 10, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 6500},
+  {"location": "Vastrapur, Ahmedabad", "safety_score": 9, "traffic_score": 7, "schools": 12, "hospitals": 6, "future_growth": "High", "avg_price_per_sqft": 7000},
+  {"location": "Bopal, Ahmedabad", "safety_score": 8, "traffic_score": 5, "schools": 9, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 5500},
+  {"location": "Prahlad Nagar, Ahmedabad", "safety_score": 9, "traffic_score": 6, "schools": 8, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 7200},
+  {"location": "Maninagar, Ahmedabad", "safety_score": 7, "traffic_score": 6, "schools": 11, "hospitals": 5, "future_growth": "Medium", "avg_price_per_sqft": 5000},
+  {"location": "Navrangpura, Ahmedabad", "safety_score": 8, "traffic_score": 7, "schools": 14, "hospitals": 6, "future_growth": "High", "avg_price_per_sqft": 6800},
+  {"location": "Thaltej, Ahmedabad", "safety_score": 8, "traffic_score": 6, "schools": 10, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 6600},
+  {"location": "Naranpura, Ahmedabad", "safety_score": 7, "traffic_score": 6, "schools": 9, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 5200},
+  {"location": "Gota, Ahmedabad", "safety_score": 7, "traffic_score": 5, "schools": 8, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 4800},
+  {"location": "Chandkheda, Ahmedabad", "safety_score": 6, "traffic_score": 6, "schools": 7, "hospitals": 3, "future_growth": "Medium", "avg_price_per_sqft": 4500},
+  {"location": "Paldi, Ahmedabad", "safety_score": 8, "traffic_score": 7, "schools": 12, "hospitals": 6, "future_growth": "High", "avg_price_per_sqft": 6400},
+  {"location": "Ambawadi, Ahmedabad", "safety_score": 8, "traffic_score": 6, "schools": 11, "hospitals": 5, "future_growth": "High", "avg_price_per_sqft": 6300},
+  {"location": "Memnagar, Ahmedabad", "safety_score": 7, "traffic_score": 6, "schools": 9, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 5100},
+  {"location": "Bodakdev, Ahmedabad", "safety_score": 9, "traffic_score": 7, "schools": 13, "hospitals": 6, "future_growth": "High", "avg_price_per_sqft": 7500},
+  {"location": "Ellis Bridge, Ahmedabad", "safety_score": 8, "traffic_score": 7, "schools": 10, "hospitals": 5, "future_growth": "Medium", "avg_price_per_sqft": 7000},
+  {"location": "Shahibaug, Ahmedabad", "safety_score": 7, "traffic_score": 6, "schools": 8, "hospitals": 4, "future_growth": "Medium", "avg_price_per_sqft": 5900},
+  {"location": "Kankaria, Ahmedabad", "safety_score": 6, "traffic_score": 5, "schools": 7, "hospitals": 3, "future_growth": "Low", "avg_price_per_sqft": 4300},
+  {"location": "Ranip, Ahmedabad", "safety_score": 6, "traffic_score": 5, "schools": 6, "hospitals": 3, "future_growth": "Low", "avg_price_per_sqft": 4100},
+  {"location": "Isanpur, Ahmedabad", "safety_score": 6, "traffic_score": 5, "schools": 7, "hospitals": 3, "future_growth": "Low", "avg_price_per_sqft": 4000},
+  {"location": "Sarkhej, Ahmedabad", "safety_score": 5, "traffic_score": 4, "schools": 5, "hospitals": 2, "future_growth": "Low", "avg_price_per_sqft": 3800}
+]
